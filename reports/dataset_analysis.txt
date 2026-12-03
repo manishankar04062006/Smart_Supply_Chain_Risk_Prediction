@@ -1,0 +1,79 @@
+SMART SUPPLY CHAIN RISK PREDICTION
+=============================================
+
+Total Rows: 180519
+Total Columns: 51
+
+COLUMN NAMES:
+['Type', 'Days for shipping (real)', 'Days for shipment (scheduled)', 'Benefit per order', 'Sales per customer', 'Delivery Status', 'Late_delivery_risk', 'Category Id', 'Category Name', 'Customer City', 'Customer Country', 'Customer Email', 'Customer Fname', 'Customer Id', 'Customer Lname', 'Customer Password', 'Customer Segment', 'Customer State', 'Customer Street', 'Customer Zipcode', 'Department Id', 'Department Name', 'Latitude', 'Longitude', 'Market', 'Order City', 'Order Country', 'Order Customer Id', 'order date (DateOrders)', 'Order Id', 'Order Item Cardprod Id', 'Order Item Discount', 'Order Item Discount Rate', 'Order Item Id', 'Order Item Product Price', 'Order Item Profit Ratio', 'Order Item Quantity', 'Sales', 'Order Item Total', 'Order Profit Per Order', 'Order Region', 'Order State', 'Order Status', 'Product Card Id', 'Product Category Id', 'Product Image', 'Product Name', 'Product Price', 'Product Status', 'shipping date (DateOrders)', 'Shipping Mode']
+
+MISSING VALUES:
+Type                             0
+Days for shipping (real)         0
+Days for shipment (scheduled)    0
+Benefit per order                0
+Sales per customer               0
+Delivery Status                  0
+Late_delivery_risk               0
+Category Id                      0
+Category Name                    0
+Customer City                    0
+Customer Country                 0
+Customer Email                   0
+Customer Fname                   0
+Customer Id                      0
+Customer Lname                   0
+Customer Password                0
+Customer Segment                 0
+Customer State                   0
+Customer Street                  0
+Customer Zipcode                 0
+Department Id                    0
+Department Name                  0
+Latitude                         0
+Longitude                        0
+Market                           0
+Order City                       0
+Order Country                    0
+Order Customer Id                0
+order date (DateOrders)          0
+Order Id                         0
+Order Item Cardprod Id           0
+Order Item Discount              0
+Order Item Discount Rate         0
+Order Item Id                    0
+Order Item Product Price         0
+Order Item Profit Ratio          0
+Order Item Quantity              0
+Sales                            0
+Order Item Total                 0
+Order Profit Per Order           0
+Order Region                     0
+Order State                      0
+Order Status                     0
+Product Card Id                  0
+Product Category Id              0
+Product Image                    0
+Product Name                     0
+Product Price                    0
+Product Status                   0
+shipping date (DateOrders)       0
+Shipping Mode                    0
+dtype: int64
+
+DUPLICATE ROWS:
+0
+
+STATISTICAL SUMMARY:
+          Type  Days for shipping (real)  Days for shipment (scheduled)  Benefit per order  Sales per customer Delivery Status  Late_delivery_risk    Category Id Category Name Customer City Customer Country Customer Email Customer Fname    Customer Id Customer Lname Customer Password Customer Segment Customer State          Customer Street  Customer Zipcode  Department Id Department Name       Latitude      Longitude  Market     Order City   Order Country  Order Customer Id order date (DateOrders)       Order Id  Order Item Cardprod Id  Order Item Discount  Order Item Discount Rate  Order Item Id  Order Item Product Price  Order Item Profit Ratio  Order Item Quantity          Sales  Order Item Total  Order Profit Per Order     Order Region Order State Order Status  Product Card Id  Product Category Id                                                     Product Image                      Product Name  Product Price  Product Status shipping date (DateOrders)   Shipping Mode
+count   180519             180519.000000                  180519.000000      180519.000000       180519.000000          180519       180519.000000  180519.000000        180519        180519           180519         180519         180519  180519.000000         180519            180519           180519         180519                   180519     180519.000000  180519.000000          180519  180519.000000  180519.000000  180519         180519          180519      180519.000000                  180519  180519.000000           180519.000000        180519.000000             180519.000000  180519.000000             180519.000000            180519.000000        180519.000000  180519.000000     180519.000000           180519.000000           180519      180519       180519    180519.000000        180519.000000                                                            180519                            180519  180519.000000        180519.0                     180519          180519
+unique       4                       NaN                            NaN                NaN                 NaN               4                 NaN            NaN            50           563                2              1            782            NaN           1109                 1                3             46                     7458               NaN            NaN              11            NaN            NaN       5           3597             164                NaN                   65752            NaN                     NaN                  NaN                       NaN            NaN                       NaN                      NaN                  NaN            NaN               NaN                     NaN               23        1089            9              NaN                  NaN                                                               118                               118            NaN             NaN                      63701               4
+top      DEBIT                       NaN                            NaN                NaN                 NaN   Late delivery                 NaN            NaN        Cleats        Caguas          EE. UU.      XXXXXXXXX           Mary            NaN          Smith         XXXXXXXXX         Consumer             PR  9126 Wishing Expressway               NaN            NaN        Fan Shop            NaN            NaN   LATAM  Santo Domingo  Estados Unidos                NaN        10/25/2016 14:39            NaN                     NaN                  NaN                       NaN            NaN                       NaN                      NaN                  NaN            NaN               NaN                     NaN  Central America  Inglaterra     COMPLETE              NaN                  NaN  http://images.acmesports.sports/Perfect+Fitness+Perfect+Rip+Deck  Perfect Fitness Perfect Rip Deck            NaN             NaN             5/9/2015 18:02  Standard Class
+freq     69295                       NaN                            NaN                NaN                 NaN           98977                 NaN            NaN         24551         66770           111146         180519          65150            NaN          64112            180519            93504          69373                      122               NaN            NaN           66861            NaN            NaN   51594           2211           24840                NaN                       5            NaN                     NaN                  NaN                       NaN            NaN                       NaN                      NaN                  NaN            NaN               NaN                     NaN            28341        6722        59491              NaN                  NaN                                                             24515                             24515            NaN             NaN                         10          107752
+mean       NaN                  3.497654                       2.931847          21.974989          183.107609             NaN            0.548291      31.851451           NaN           NaN              NaN            NaN            NaN    6691.379495            NaN               NaN              NaN            NaN                      NaN      35920.852021       5.443460             NaN      29.719955     -84.915675     NaN            NaN             NaN        6691.379495                     NaN   36221.894903              692.509764            20.664741                  0.101668   90260.000000                141.232550                 0.120647             2.127638     203.772096        183.107609               21.974989              NaN         NaN          NaN       692.509764            31.851451                                                               NaN                               NaN     141.232550             0.0                        NaN             NaN
+std        NaN                  1.623722                       1.374449         104.433526          120.043670             NaN            0.497664      15.640064           NaN           NaN              NaN            NaN            NaN    4162.918106            NaN               NaN              NaN            NaN                      NaN      37542.209723       1.629246             NaN       9.813646      21.433241     NaN            NaN             NaN        4162.918106                     NaN   21045.379569              336.446807            21.800901                  0.070415   52111.490959                139.732492                 0.466796             1.453451     132.273077        120.043670              104.433526              NaN         NaN          NaN       336.446807            15.640064                                                               NaN                               NaN     139.732492             0.0                        NaN             NaN
+min        NaN                  0.000000                       0.000000       -4274.979980            7.490000             NaN            0.000000       2.000000           NaN           NaN              NaN            NaN            NaN       1.000000            NaN               NaN              NaN            NaN                      NaN        603.000000       2.000000             NaN     -33.937553    -158.025986     NaN            NaN             NaN           1.000000                     NaN       1.000000               19.000000             0.000000                  0.000000       1.000000                  9.990000                -2.750000             1.000000       9.990000          7.490000            -4274.979980              NaN         NaN          NaN        19.000000             2.000000                                                               NaN                               NaN       9.990000             0.0                        NaN             NaN
+25%        NaN                  2.000000                       2.000000           7.000000          104.379997             NaN            0.000000      18.000000           NaN           NaN              NaN            NaN            NaN    3258.500000            NaN               NaN              NaN            NaN                      NaN        725.000000       4.000000             NaN      18.265432     -98.446312     NaN            NaN             NaN        3258.500000                     NaN   18057.000000              403.000000             5.400000                  0.040000   45130.500000                 50.000000                 0.080000             1.000000     119.980003        104.379997                7.000000              NaN         NaN          NaN       403.000000            18.000000                                                               NaN                               NaN      50.000000             0.0                        NaN             NaN
+50%        NaN                  3.000000                       4.000000          31.520000          163.990005             NaN            1.000000      29.000000           NaN           NaN              NaN            NaN            NaN    6457.000000            NaN               NaN              NaN            NaN                      NaN      19380.000000       5.000000             NaN      33.144863     -76.847908     NaN            NaN             NaN        6457.000000                     NaN   36140.000000              627.000000            14.000000                  0.100000   90260.000000                 59.990002                 0.270000             1.000000     199.919998        163.990005               31.520000              NaN         NaN          NaN       627.000000            29.000000                                                               NaN                               NaN      59.990002             0.0                        NaN             NaN
+75%        NaN                  5.000000                       4.000000          64.800003          247.399994             NaN            1.000000      45.000000           NaN           NaN              NaN            NaN            NaN    9779.000000            NaN               NaN              NaN            NaN                      NaN      78207.000000       7.000000             NaN      39.279617     -66.370583     NaN            NaN             NaN        9779.000000                     NaN   54144.000000             1004.000000            29.990000                  0.160000  135389.500000                199.990005                 0.360000             3.000000     299.950012        247.399994               64.800003              NaN         NaN          NaN      1004.000000            45.000000                                                               NaN                               NaN     199.990005             0.0                        NaN             NaN
+max        NaN                  6.000000                       4.000000         911.799988         1939.989990             NaN            1.000000      76.000000           NaN           NaN              NaN            NaN            NaN   20757.000000            NaN               NaN              NaN            NaN                      NaN      99205.000000      12.000000             NaN      48.781933     115.263077     NaN            NaN             NaN       20757.000000                     NaN   77204.000000             1363.000000           500.000000                  0.250000  180519.000000               1999.989990                 0.500000             5.000000    1999.989990       1939.989990              911.799988              NaN         NaN          NaN      1363.000000            76.000000                                                               NaN                               NaN    1999.989990             0.0                        NaN             NaN
